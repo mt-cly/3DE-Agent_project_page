@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3DE-Agent — Interactive Agent Reasoning Traces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>3DE-Agent</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Project Page</a>
+        <a href="https://github.com/mt-cly/3DE-Agent" target="_blank" rel="noopener">GitHub Code</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 48px;">
+      <div class="container container-wide">
+        <div class="section-head">
+          <h2>Interactive Agent Reasoning Traces</h2>
+          <p class="section-sub">Inspect full step-by-step <strong>Plan &rarr; Execute &rarr; Verify</strong> logs, tool invocations, and clickable full-resolution visual self-checks from our open-source inference release.</p>
+        </div>
+        <div class="trace-grid">
+          <a class="trace-card" href="kitchen_rotate.html" target="_blank" rel="noopener">
+            <div class="trace-thumb"><img src="thumbs/kitchen_rotate.jpg" alt="Kitchen Excavator Rotation" loading="lazy" /></div>
+            <div class="trace-body">
+              <div class="trace-meta"><span class="scene-chip">Kitchen</span><span class="trace-badge">86 Steps &middot; 5&times; OPSD Refiner</span></div>
+              <h3>Excavator Rotation + Multi-View Refiner</h3>
+              <p>&ldquo;How about if the excavator faces on me?&rdquo;</p>
+              <span class="trace-cta">Open Interactive Trace &rarr;</span>
+            </div>
+          </a>
+
+          <a class="trace-card" href="horns_obsidian_lava.html" target="_blank" rel="noopener">
+            <div class="trace-thumb"><img src="thumbs/horns_obsidian_lava.jpg" alt="Horns Obsidian Lava" loading="lazy" /></div>
+            <div class="trace-body">
+              <div class="trace-meta"><span class="scene-chip">Horns</span><span class="trace-badge">59 Steps &middot; Material &amp; VFX</span></div>
+              <h3>Obsidian Lava Triceratops</h3>
+              <p>&ldquo;Volcanic obsidian skull with molten lava cracks, flaming eyes, and horn-tip lightning.&rdquo;</p>
+              <span class="trace-cta">Open Interactive Trace &rarr;</span>
+            </div>
+          </a>
+
+          <a class="trace-card" href="waymo_night.html" target="_blank" rel="noopener">
+            <div class="trace-thumb"><img src="thumbs/waymo_night.jpg" alt="Waymo Nighttime Relighting" loading="lazy" /></div>
+            <div class="trace-body">
+              <div class="trace-meta"><span class="scene-chip">Waymo AD</span><span class="trace-badge">46 Steps &middot; Relighting</span></div>
+              <h3>Autonomous Driving Nighttime Relighting</h3>
+              <p>&ldquo;Daytime SF hillside STOP intersection &rarr; dark night with streetlamps &amp; headlights.&rdquo;</p>
+              <span class="trace-cta">Open Interactive Trace &rarr;</span>
+            </div>
+          </a>
+
+          <a class="trace-card" href="bear_hex.html" target="_blank" rel="noopener">
+            <div class="trace-thumb"><img src="thumbs/bear_hex.jpg" alt="Bear Hexagonal See-Through Windows" loading="lazy" /></div>
+            <div class="trace-body">
+              <div class="trace-meta"><span class="scene-chip">Bear</span><span class="trace-badge">41 Steps &middot; Sculpting</span></div>
+              <h3>Hexagonal See-Through Windows</h3>
+              <p>&ldquo;Interleave the solid granite bear with crisp hexagonal see-through windows.&rdquo;</p>
+              <span class="trace-cta">Open Interactive Trace &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>3DE-Agent</strong> &middot; Reasoning Traces</p>
+      <p class="footer-note">Generated directly from <code>events.jsonl</code> via <code>visualize_trace.py</code> in the official inference release.</p>
+    </div>
+  </footer>
+</body>
+</html>
