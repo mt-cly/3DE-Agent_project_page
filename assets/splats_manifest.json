@@ -1,17 +1,17 @@
 {
   "bear_hex_transparent": {
     "file": "bear_hex_transparent.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.6619,
       1.0875,
       -2.8898
     ],
     "lookAt": [
-      0.3611,
-      1.0242,
-      8.9835
+      0.3678,
+      1.1484,
+      1.5335
     ],
     "up": [
       0.1523,
@@ -21,17 +21,17 @@
   },
   "bicycle_rain_lightning": {
     "file": "bicycle_rain_lightning.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.3584,
       0.8453,
       -2.119
     ],
     "lookAt": [
-      -1.9538,
-      0.9423,
-      -1.2019
+      0.3924,
+      0.4163,
+      0.1334
     ],
     "up": [
       0.02,
@@ -41,17 +41,17 @@
   },
   "garden_lava_splash": {
     "file": "garden_lava_splash.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.9271,
       -1.2684,
       4.1789
     ],
     "lookAt": [
-      -0.6991,
-      2.6603,
-      0.0287
+      -0.449,
+      1.6338,
+      0.8811
     ],
     "up": [
       -0.0168,
@@ -61,17 +61,17 @@
   },
   "trex_flesh_revival": {
     "file": "trex_flesh_revival.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.3748,
       -3.0649,
       0.0357
     ],
     "lookAt": [
-      -0.2341,
-      -2.1435,
-      49.2088
+      -0.6505,
+      -1.0109,
+      37.0523
     ],
     "up": [
       0.0072,
@@ -81,17 +81,17 @@
   },
   "kitchen_voxel_rift": {
     "file": "kitchen_voxel_rift.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.1321,
       2.3911,
       -0.9912
     ],
     "lookAt": [
-      0.0019,
-      1.2443,
-      2.3906
+      -0.4218,
+      1.66,
+      1.5906
     ],
     "up": [
       -0.073,
@@ -101,17 +101,17 @@
   },
   "bicycle_exploded": {
     "file": "bicycle_exploded.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.3584,
       0.8453,
       -2.119
     ],
     "lookAt": [
-      -1.9538,
-      0.9423,
-      -1.2019
+      0.3924,
+      0.4163,
+      0.1334
     ],
     "up": [
       0.02,
@@ -121,17 +121,17 @@
   },
   "bear_nailong": {
     "file": "bear_nailong.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.6619,
       1.0875,
       -2.8898
     ],
     "lookAt": [
-      0.3615,
-      1.0243,
-      8.9697
+      0.3678,
+      1.1484,
+      1.5335
     ],
     "up": [
       0.1523,
@@ -141,17 +141,17 @@
   },
   "bear_underwater": {
     "file": "bear_underwater.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.6619,
       1.0875,
       -2.8898
     ],
     "lookAt": [
-      0.4838,
-      1.05,
-      4.1412
+      0.3678,
+      1.1484,
+      1.5335
     ],
     "up": [
       0.1523,
@@ -161,17 +161,17 @@
   },
   "garden_portal": {
     "file": "garden_portal.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.9271,
       -1.2684,
       4.1789
     ],
     "lookAt": [
-      -1.0991,
-      3.6267,
-      -0.9921
+      -0.449,
+      1.6338,
+      0.8811
     ],
     "up": [
       -0.0168,
@@ -181,17 +181,17 @@
   },
   "face_xianxia_dragon": {
     "file": "face_xianxia_dragon.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       3.7139,
       -0.2472,
       1.7689
     ],
     "lookAt": [
-      -0.8433,
-      -0.1556,
-      6.5131
+      -1.2382,
+      0.0463,
+      7.5772
     ],
     "up": [
       0.0121,
@@ -201,17 +201,17 @@
   },
   "bicycle_enchanted": {
     "file": "bicycle_enchanted.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.3584,
       0.8453,
       -2.119
     ],
     "lookAt": [
-      -1.9538,
-      0.9423,
-      -1.2019
+      0.3924,
+      0.4163,
+      0.1334
     ],
     "up": [
       0.02,
@@ -221,17 +221,17 @@
   },
   "horns_obsidian_lava": {
     "file": "horns_obsidian_lava.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 247783,
+    "size_mb": 7.93,
     "position": [
       -4.9043,
       -3.0158,
       -1.3833
     ],
     "lookAt": [
-      1.6122,
-      0.9403,
-      33.1727
+      0.5944,
+      1.4002,
+      29.7979
     ],
     "up": [
       0.011,
@@ -241,17 +241,17 @@
   },
   "kitchen_spotlight": {
     "file": "kitchen_spotlight.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.1321,
       2.3911,
       -0.9912
     ],
     "lookAt": [
-      -0.0368,
-      1.2584,
-      2.3489
+      -0.4218,
+      1.66,
+      1.5906
     ],
     "up": [
       -0.073,
@@ -261,17 +261,17 @@
   },
   "replica_cyberpunk": {
     "file": "replica_cyberpunk.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       3.453,
       0.4546,
       0.5936
     ],
     "lookAt": [
-      2.1301,
-      0.0069,
-      -0.1561
+      2.6507,
+      1.1544,
+      0.0324
     ],
     "up": [
       0.0896,
@@ -281,17 +281,17 @@
   },
   "face_cyber_splitbg": {
     "file": "face_cyber_splitbg.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       3.7139,
       -0.2472,
       1.7689
     ],
     "lookAt": [
-      -7.6994,
-      -0.0179,
-      13.6506
+      -1.2382,
+      0.0463,
+      7.5772
     ],
     "up": [
       0.0121,
@@ -301,17 +301,17 @@
   },
   "bear_petals": {
     "file": "bear_petals.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.6619,
       1.0875,
       -2.8898
     ],
     "lookAt": [
-      0.3611,
-      1.0242,
-      8.9842
+      0.3678,
+      1.1484,
+      1.5335
     ],
     "up": [
       0.1523,
@@ -321,17 +321,17 @@
   },
   "trex_moss": {
     "file": "trex_moss.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -3.3748,
       -3.0649,
       0.0357
     ],
     "lookAt": [
-      -0.5207,
-      -2.2276,
-      44.7221
+      -0.6638,
+      -0.0152,
+      26.4446
     ],
     "up": [
       0.0026,
@@ -341,17 +341,17 @@
   },
   "stump_rockstar_fox": {
     "file": "stump_rockstar_fox.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.8217,
       4.0789,
       -0.9879
     ],
     "lookAt": [
-      -3.3505,
-      -16.8764,
-      19.0435
+      0.2915,
+      0.5178,
+      1.032
     ],
     "up": [
       0.016,
@@ -361,17 +361,17 @@
   },
   "waymo4d_winter_snow": {
     "file": "waymo4d_winter_snow.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.0156,
       -1.5548,
       2.1044
     ],
     "lookAt": [
-      1.9642,
-      -44.4059,
-      1.202
+      0.7261,
+      -15.4486,
+      2.0314
     ],
     "up": [
       0.0106,
@@ -381,17 +381,17 @@
   },
   "waymo4d_autumn_golden": {
     "file": "waymo4d_autumn_golden.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -1.5201,
       -0.205,
       2.1238
     ],
     "lookAt": [
-      -40.3201,
-      -6.3468,
-      3.2964
+      -14.0518,
+      -2.2138,
+      2.2017
     ],
     "up": [
       0.0184,
@@ -401,17 +401,17 @@
   },
   "waymo4d_construction_cones": {
     "file": "waymo4d_construction_cones.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.0156,
       -1.5548,
       2.1044
     ],
     "lookAt": [
-      1.9642,
-      -44.4059,
-      1.202
+      0.7261,
+      -15.4486,
+      2.0314
     ],
     "up": [
       0.0106,
@@ -421,17 +421,17 @@
   },
   "waymo_ad_gravel": {
     "file": "waymo_ad_gravel.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -0.3828,
       -1.5068,
       2.1082
     ],
     "lookAt": [
-      -10.9454,
-      -50.7189,
-      3.0403
+      -3.4652,
+      -14.0883,
+      2.0823
     ],
     "up": [
       -0.0071,
@@ -441,17 +441,17 @@
   },
   "waymo_ad_traffic_light": {
     "file": "waymo_ad_traffic_light.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -0.3828,
       -1.5068,
       2.1082
     ],
     "lookAt": [
-      -10.6799,
-      -49.4817,
-      3.0169
+      -3.4652,
+      -14.0883,
+      2.0823
     ],
     "up": [
       -0.0071,
@@ -461,17 +461,17 @@
   },
   "waymo_s1_remove_suv": {
     "file": "waymo_s1_remove_suv.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       1.348,
       -0.8652,
       2.0724
     ],
     "lookAt": [
-      38.7892,
-      -21.8211,
-      0.88
+      12.0221,
+      -9.3294,
+      1.7947
     ],
     "up": [
       -0.0144,
@@ -481,17 +481,17 @@
   },
   "waymo_s2_night": {
     "file": "waymo_s2_night.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       1.2631,
       0.0098,
       2.2918
     ],
     "lookAt": [
-      56.5311,
-      2.8905,
-      9.5493
+      14.8843,
+      0.7132,
+      4.0343
     ],
     "up": [
       -0.1224,
@@ -501,17 +501,17 @@
   },
   "waymo_s3_flooded": {
     "file": "waymo_s3_flooded.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -1.5462,
       0.0899,
       2.1129
     ],
     "lookAt": [
-      -53.6289,
-      0.8794,
-      2.5536
+      -23.1913,
+      0.8352,
+      2.0682
     ],
     "up": [
       0.0089,
@@ -521,17 +521,17 @@
   },
   "waymo_s4_sandstorm": {
     "file": "waymo_s4_sandstorm.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       1.5614,
       -0.0122,
       2.1042
     ],
     "lookAt": [
-      54.3543,
-      1.8133,
-      2.6519
+      20.8366,
+      -0.016,
+      1.8935
     ],
     "up": [
       -0.0084,
@@ -541,17 +541,17 @@
   },
   "waymo_s4_wet_night": {
     "file": "waymo_s4_wet_night.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       1.5614,
       -0.0122,
       2.1042
     ],
     "lookAt": [
-      54.3543,
-      1.8133,
-      2.6519
+      20.8366,
+      -0.016,
+      1.8935
     ],
     "up": [
       -0.0084,
@@ -561,17 +561,17 @@
   },
   "waymo_s5_police": {
     "file": "waymo_s5_police.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.8584,
       -1.2268,
       2.1492
     ],
     "lookAt": [
-      22.2025,
-      -32.5694,
-      3.1232
+      2.773,
+      -13.1989,
+      2.411
     ],
     "up": [
       -0.0028,
@@ -581,17 +581,17 @@
   },
   "emb_e1_franka_clutter": {
     "file": "emb_e1_franka_clutter.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       0.9356,
       -1.1057,
       0.64
     ],
     "lookAt": [
-      0.5038,
-      -0.1796,
-      0.1207
+      0.42,
+      0.0,
+      0.02
     ],
     "up": [
       -0.4112,
@@ -601,17 +601,17 @@
   },
   "emb_e2_nordic_home": {
     "file": "emb_e2_nordic_home.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 235507,
+    "size_mb": 7.54,
     "position": [
       -1.4897,
       0.4897,
       -2.8464
     ],
     "lookAt": [
-      0.1948,
-      -0.5962,
-      -0.6652
+      0.7087,
+      0.1075,
+      -1.0963
     ],
     "up": [
       -0.9679,
@@ -621,17 +621,17 @@
   },
   "emb_e3_factory_lanes": {
     "file": "emb_e3_factory_lanes.splat",
-    "splats": 180000,
-    "size_mb": 5.76,
+    "splats": 350000,
+    "size_mb": 11.2,
     "position": [
       -0.2717,
       -0.2895,
       4.345
     ],
     "lookAt": [
-      -0.2264,
-      0.5624,
-      -0.5043
+      0.0471,
+      0.2602,
+      -0.5576
     ],
     "up": [
       -0.9976,

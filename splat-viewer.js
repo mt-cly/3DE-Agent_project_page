@@ -23,7 +23,7 @@ function loadLibs() {
 
 function loadManifest() {
   if (!manifestPromise) {
-    manifestPromise = fetch('assets/splats_manifest.json')
+    manifestPromise = fetch('assets/splats_manifest.json?v=2')
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
@@ -74,7 +74,7 @@ async function loadScene(sceneId) {
       up: [0, -1, 0],
     };
 
-    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.splat`;
+    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.splat?v=2`;
     setLoading(true, 'Loading 3D Gaussians… 0%');
 
     viewer = new GaussianSplats3D.Viewer({
