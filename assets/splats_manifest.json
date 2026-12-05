@@ -1,0 +1,642 @@
+{
+  "bear_hex_transparent": {
+    "file": "bear_hex_transparent.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.6619,
+      1.0875,
+      -2.8898
+    ],
+    "lookAt": [
+      0.3611,
+      1.0242,
+      8.9835
+    ],
+    "up": [
+      0.1523,
+      -0.8601,
+      -0.487
+    ]
+  },
+  "bicycle_rain_lightning": {
+    "file": "bicycle_rain_lightning.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.3584,
+      0.8453,
+      -2.119
+    ],
+    "lookAt": [
+      -1.9538,
+      0.9423,
+      -1.2019
+    ],
+    "up": [
+      0.02,
+      -0.9975,
+      -0.0676
+    ]
+  },
+  "garden_lava_splash": {
+    "file": "garden_lava_splash.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.9271,
+      -1.2684,
+      4.1789
+    ],
+    "lookAt": [
+      -0.6991,
+      2.6603,
+      0.0287
+    ],
+    "up": [
+      -0.0168,
+      -0.8525,
+      -0.5225
+    ]
+  },
+  "trex_flesh_revival": {
+    "file": "trex_flesh_revival.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.3748,
+      -3.0649,
+      0.0357
+    ],
+    "lookAt": [
+      -0.2341,
+      -2.1435,
+      49.2088
+    ],
+    "up": [
+      0.0072,
+      -0.9996,
+      -0.029
+    ]
+  },
+  "kitchen_voxel_rift": {
+    "file": "kitchen_voxel_rift.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.1321,
+      2.3911,
+      -0.9912
+    ],
+    "lookAt": [
+      0.0019,
+      1.2443,
+      2.3906
+    ],
+    "up": [
+      -0.073,
+      -0.7309,
+      -0.6786
+    ]
+  },
+  "bicycle_exploded": {
+    "file": "bicycle_exploded.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.3584,
+      0.8453,
+      -2.119
+    ],
+    "lookAt": [
+      -1.9538,
+      0.9423,
+      -1.2019
+    ],
+    "up": [
+      0.02,
+      -0.9975,
+      -0.0676
+    ]
+  },
+  "bear_nailong": {
+    "file": "bear_nailong.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.6619,
+      1.0875,
+      -2.8898
+    ],
+    "lookAt": [
+      0.3615,
+      1.0243,
+      8.9697
+    ],
+    "up": [
+      0.1523,
+      -0.8601,
+      -0.487
+    ]
+  },
+  "bear_underwater": {
+    "file": "bear_underwater.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.6619,
+      1.0875,
+      -2.8898
+    ],
+    "lookAt": [
+      0.4838,
+      1.05,
+      4.1412
+    ],
+    "up": [
+      0.1523,
+      -0.8601,
+      -0.487
+    ]
+  },
+  "garden_portal": {
+    "file": "garden_portal.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.9271,
+      -1.2684,
+      4.1789
+    ],
+    "lookAt": [
+      -1.0991,
+      3.6267,
+      -0.9921
+    ],
+    "up": [
+      -0.0168,
+      -0.8525,
+      -0.5225
+    ]
+  },
+  "face_xianxia_dragon": {
+    "file": "face_xianxia_dragon.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      3.7139,
+      -0.2472,
+      1.7689
+    ],
+    "lookAt": [
+      -0.8433,
+      -0.1556,
+      6.5131
+    ],
+    "up": [
+      0.0121,
+      -0.9999,
+      -0.0035
+    ]
+  },
+  "bicycle_enchanted": {
+    "file": "bicycle_enchanted.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.3584,
+      0.8453,
+      -2.119
+    ],
+    "lookAt": [
+      -1.9538,
+      0.9423,
+      -1.2019
+    ],
+    "up": [
+      0.02,
+      -0.9975,
+      -0.0676
+    ]
+  },
+  "horns_obsidian_lava": {
+    "file": "horns_obsidian_lava.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -4.9043,
+      -3.0158,
+      -1.3833
+    ],
+    "lookAt": [
+      1.6122,
+      0.9403,
+      33.1727
+    ],
+    "up": [
+      0.011,
+      -0.9988,
+      0.0485
+    ]
+  },
+  "kitchen_spotlight": {
+    "file": "kitchen_spotlight.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.1321,
+      2.3911,
+      -0.9912
+    ],
+    "lookAt": [
+      -0.0368,
+      1.2584,
+      2.3489
+    ],
+    "up": [
+      -0.073,
+      -0.7309,
+      -0.6786
+    ]
+  },
+  "replica_cyberpunk": {
+    "file": "replica_cyberpunk.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      3.453,
+      0.4546,
+      0.5936
+    ],
+    "lookAt": [
+      2.1301,
+      0.0069,
+      -0.1561
+    ],
+    "up": [
+      0.0896,
+      -0.0091,
+      0.9959
+    ]
+  },
+  "face_cyber_splitbg": {
+    "file": "face_cyber_splitbg.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      3.7139,
+      -0.2472,
+      1.7689
+    ],
+    "lookAt": [
+      -7.6994,
+      -0.0179,
+      13.6506
+    ],
+    "up": [
+      0.0121,
+      -0.9999,
+      -0.0035
+    ]
+  },
+  "bear_petals": {
+    "file": "bear_petals.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.6619,
+      1.0875,
+      -2.8898
+    ],
+    "lookAt": [
+      0.3611,
+      1.0242,
+      8.9842
+    ],
+    "up": [
+      0.1523,
+      -0.8601,
+      -0.487
+    ]
+  },
+  "trex_moss": {
+    "file": "trex_moss.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -3.3748,
+      -3.0649,
+      0.0357
+    ],
+    "lookAt": [
+      -0.5207,
+      -2.2276,
+      44.7221
+    ],
+    "up": [
+      0.0026,
+      -0.999,
+      0.0456
+    ]
+  },
+  "stump_rockstar_fox": {
+    "file": "stump_rockstar_fox.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.8217,
+      4.0789,
+      -0.9879
+    ],
+    "lookAt": [
+      -3.3505,
+      -16.8764,
+      19.0435
+    ],
+    "up": [
+      0.016,
+      -0.6997,
+      -0.7143
+    ]
+  },
+  "waymo4d_winter_snow": {
+    "file": "waymo4d_winter_snow.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.0156,
+      -1.5548,
+      2.1044
+    ],
+    "lookAt": [
+      1.9642,
+      -44.4059,
+      1.202
+    ],
+    "up": [
+      0.0106,
+      -0.0314,
+      0.9995
+    ]
+  },
+  "waymo4d_autumn_golden": {
+    "file": "waymo4d_autumn_golden.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -1.5201,
+      -0.205,
+      2.1238
+    ],
+    "lookAt": [
+      -40.3201,
+      -6.3468,
+      3.2964
+    ],
+    "up": [
+      0.0184,
+      0.0035,
+      0.9998
+    ]
+  },
+  "waymo4d_construction_cones": {
+    "file": "waymo4d_construction_cones.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.0156,
+      -1.5548,
+      2.1044
+    ],
+    "lookAt": [
+      1.9642,
+      -44.4059,
+      1.202
+    ],
+    "up": [
+      0.0106,
+      -0.0314,
+      0.9995
+    ]
+  },
+  "waymo_ad_gravel": {
+    "file": "waymo_ad_gravel.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -0.3828,
+      -1.5068,
+      2.1082
+    ],
+    "lookAt": [
+      -10.9454,
+      -50.7189,
+      3.0403
+    ],
+    "up": [
+      -0.0071,
+      0.0137,
+      0.9999
+    ]
+  },
+  "waymo_ad_traffic_light": {
+    "file": "waymo_ad_traffic_light.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -0.3828,
+      -1.5068,
+      2.1082
+    ],
+    "lookAt": [
+      -10.6799,
+      -49.4817,
+      3.0169
+    ],
+    "up": [
+      -0.0071,
+      0.0137,
+      0.9999
+    ]
+  },
+  "waymo_s1_remove_suv": {
+    "file": "waymo_s1_remove_suv.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      1.348,
+      -0.8652,
+      2.0724
+    ],
+    "lookAt": [
+      38.7892,
+      -21.8211,
+      0.88
+    ],
+    "up": [
+      -0.0144,
+      -0.0331,
+      0.9993
+    ]
+  },
+  "waymo_s2_night": {
+    "file": "waymo_s2_night.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      1.2631,
+      0.0098,
+      2.2918
+    ],
+    "lookAt": [
+      56.5311,
+      2.8905,
+      9.5493
+    ],
+    "up": [
+      -0.1224,
+      -0.018,
+      0.9923
+    ]
+  },
+  "waymo_s3_flooded": {
+    "file": "waymo_s3_flooded.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -1.5462,
+      0.0899,
+      2.1129
+    ],
+    "lookAt": [
+      -53.6289,
+      0.8794,
+      2.5536
+    ],
+    "up": [
+      0.0089,
+      0.0186,
+      0.9998
+    ]
+  },
+  "waymo_s4_sandstorm": {
+    "file": "waymo_s4_sandstorm.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      1.5614,
+      -0.0122,
+      2.1042
+    ],
+    "lookAt": [
+      54.3543,
+      1.8133,
+      2.6519
+    ],
+    "up": [
+      -0.0084,
+      -0.0138,
+      0.9999
+    ]
+  },
+  "waymo_s4_wet_night": {
+    "file": "waymo_s4_wet_night.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      1.5614,
+      -0.0122,
+      2.1042
+    ],
+    "lookAt": [
+      54.3543,
+      1.8133,
+      2.6519
+    ],
+    "up": [
+      -0.0084,
+      -0.0138,
+      0.9999
+    ]
+  },
+  "waymo_s5_police": {
+    "file": "waymo_s5_police.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.8584,
+      -1.2268,
+      2.1492
+    ],
+    "lookAt": [
+      22.2025,
+      -32.5694,
+      3.1232
+    ],
+    "up": [
+      -0.0028,
+      0.0174,
+      0.9998
+    ]
+  },
+  "emb_e1_franka_clutter": {
+    "file": "emb_e1_franka_clutter.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      0.9356,
+      -1.1057,
+      0.64
+    ],
+    "lookAt": [
+      0.5038,
+      -0.1796,
+      0.1207
+    ],
+    "up": [
+      -0.4112,
+      0.0,
+      0.9115
+    ]
+  },
+  "emb_e2_nordic_home": {
+    "file": "emb_e2_nordic_home.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -1.4897,
+      0.4897,
+      -2.8464
+    ],
+    "lookAt": [
+      0.1948,
+      -0.5962,
+      -0.6652
+    ],
+    "up": [
+      -0.9679,
+      -0.0125,
+      0.2509
+    ]
+  },
+  "emb_e3_factory_lanes": {
+    "file": "emb_e3_factory_lanes.splat",
+    "splats": 180000,
+    "size_mb": 5.76,
+    "position": [
+      -0.2717,
+      -0.2895,
+      4.345
+    ],
+    "lookAt": [
+      -0.2264,
+      0.5624,
+      -0.5043
+    ],
+    "up": [
+      -0.9976,
+      0.0666,
+      0.0161
+    ]
+  }
+}

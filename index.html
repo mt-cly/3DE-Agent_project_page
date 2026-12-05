@@ -86,11 +86,29 @@
         <div class="gallery-showcase">
           <div class="gallery-showcase-head">
             <h2>3D Editing Gallery</h2>
-            <span class="gallery-counter" id="stageCounter">1 / 18</span>
+            <div class="gallery-head-right">
+              <div class="stage-mode-toggle" role="tablist" aria-label="View mode">
+                <button type="button" class="mode-btn active" id="modeVideoBtn" role="tab" aria-selected="true">Video</button>
+                <button type="button" class="mode-btn" id="mode3DBtn" role="tab" aria-selected="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  Interactive 3D
+                </button>
+              </div>
+              <span class="gallery-counter" id="stageCounter">1 / 32</span>
+            </div>
           </div>
 
-          <div class="stage-frame">
+          <div class="stage-frame" id="stageFrame">
             <video id="stageVideo" autoplay muted playsinline preload="auto"></video>
+            <div class="stage-3d-wrap" id="stage3DWrap" hidden>
+              <div class="stage-3d-canvas" id="stage3DCanvas"></div>
+              <div class="stage-3d-loading" id="stage3DLoading" hidden>
+                <span class="spinner"></span>
+                <span id="stage3DStatus">Loading 3D Gaussians…</span>
+              </div>
+              <div class="stage-3d-hint">Drag to orbit &middot; Right-drag to pan &middot; Scroll to zoom</div>
+              <button type="button" class="stage-3d-reset" id="stage3DReset" aria-label="Reset 3D camera">Reset View</button>
+            </div>
             <div class="stage-loader" id="stageLoader" aria-hidden="true">
               <span class="spinner"></span>
               <span>Loading…</span>
@@ -230,5 +248,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script type="module" src="splat-viewer.js"></script>
 </body>
 </html>

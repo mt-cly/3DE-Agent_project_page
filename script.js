@@ -357,6 +357,11 @@ if (heroVideo && heroScene && heroCategory && heroPrompt && heroPills && feature
 
 /* ---------- CAT3D-Style Stage + Bottom Thumbnail Strip ---------- */
 const stageVideo = document.getElementById('stageVideo');
+const stageFrame = document.getElementById('stageFrame');
+const stage3DWrap = document.getElementById('stage3DWrap');
+const modeVideoBtn = document.getElementById('modeVideoBtn');
+const mode3DBtn = document.getElementById('mode3DBtn');
+const stageSideLabels = document.querySelector('.stage-side-labels');
 const stageScene = document.getElementById('stageScene');
 const stagePrompt = document.getElementById('stagePrompt');
 const stageCounter = document.getElementById('stageCounter');
@@ -364,6 +369,7 @@ const stageLoader = document.getElementById('stageLoader');
 const thumbTrack = document.getElementById('thumbTrack');
 let currentIdx = 0;
 let loopCount = 0;
+let stageMode = 'video';
 const LOOPS_PER_DEMO = 3;
 
 // In-memory Blob URL cache for instant zero-wait video switching
@@ -390,6 +396,7 @@ if (stageVideo && thumbTrack && DEMOS.length > 0) {
   stageVideo.addEventListener('playing', () => showLoader(false));
   stageVideo.addEventListener('canplay', () => showLoader(false));
   stageVideo.addEventListener('ended', () => {
+    if (stageMode !== 'video') return;
     loopCount += 1;
     if (loopCount >= LOOPS_PER_DEMO) {
       selectDemo(currentIdx + 1, true);
@@ -398,6 +405,36 @@ if (stageVideo && thumbTrack && DEMOS.length > 0) {
       stageVideo.play().catch(() => {});
     }
   });
+
+  function setStageMode(mode) {
+    if (stageMode === mode) return;
+    stageMode = mode;
+    const is3D = mode === '3d';
+    modeVideoBtn?.classList.toggle('active', !is3D);
+    modeVideoBtn?.setAttribute('aria-selected', !is3D ? 'true' : 'false');
+    mode3DBtn?.classList.toggle('active', is3D);
+    mode3DBtn?.setAttribute('aria-selected', is3D ? 'true' : 'false');
+    if (stage3DWrap) stage3DWrap.hidden = !is3D;
+    if (stageSideLabels) stageSideLabels.style.display = is3D ? 'none' : '';
+    stageFrame?.classList.toggle('mode-3d', is3D);
+
+    const item = DEMOS[currentIdx];
+    if (is3D) {
+      stageVideo.pause();
+      showLoader(false);
+      if (window.SplatStage) {
+        window.SplatStage.load(item.id);
+      } else {
+        setTimeout(() => window.SplatStage?.load(item.id), 150);
+      }
+    } else {
+      window.SplatStage?.hide();
+      stageVideo.play().catch(() => {});
+    }
+  }
+
+  modeVideoBtn?.addEventListener('click', () => setStageMode('video'));
+  mode3DBtn?.addEventListener('click', () => setStageMode('3d'));
 
   const thumbButtons = DEMOS.map((item, i) => {
     const btn = document.createElement('button');
@@ -422,15 +459,21 @@ if (stageVideo && thumbTrack && DEMOS.length > 0) {
 
     const cachedUrl = videoBlobCache.get(item.src);
     stageVideo.poster = `assets/posters/${item.id}.jpg`;
-    if (cachedUrl) {
+    if (stageMode === '3d') {
+      showLoader(false);
+      stageVideo.src = cachedUrl || item.src;
+      stageVideo.pause();
+      window.SplatStage?.load(item.id);
+    } else if (cachedUrl) {
       showLoader(false);
       stageVideo.src = cachedUrl;
+      stageVideo.play().catch(() => {});
     } else {
       showLoader(true);
       stageVideo.src = item.src;
       prefetchVideo(item.src);
+      stageVideo.play().catch(() => {});
     }
-    stageVideo.play().catch(() => {});
 
     // Warm next 2 and previous 1 demos in the background for instant switching
     setTimeout(() => {
@@ -463,12 +506,15 @@ if (stageVideo && thumbTrack && DEMOS.length > 0) {
   document.getElementById('stagePrev')?.addEventListener('click', () => selectDemo(currentIdx - 1));
   document.getElementById('stageNext')?.addEventListener('click', () => selectDemo(currentIdx + 1));
   document.getElementById('stageExpand')?.addEventListener('click', () => {
-    const req = stageVideo.requestFullscreen || stageVideo.webkitRequestFullscreen || stageVideo.msRequestFullscreen;
+    const target = stageMode === '3d' && stage3DWrap ? stage3DWrap : stageVideo;
+    const req = target.requestFullscreen || target.webkitRequestFullscreen || target.msRequestFullscreen;
     if (req) {
-      Promise.resolve(req.call(stageVideo)).catch(() => openLightbox(DEMOS[currentIdx]));
-    } else if (stageVideo.webkitEnterFullscreen) {
+      Promise.resolve(req.call(target)).catch(() => {
+        if (stageMode === 'video') openLightbox(DEMOS[currentIdx]);
+      });
+    } else if (stageMode === 'video' && stageVideo.webkitEnterFullscreen) {
       stageVideo.webkitEnterFullscreen();
-    } else {
+    } else if (stageMode === 'video') {
       openLightbox(DEMOS[currentIdx]);
     }
   });

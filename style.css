@@ -1403,3 +1403,151 @@ tbody tr:last-child td {
   font-weight: 600;
   color: #0d9488;
 }
+
+/* ---------- Interactive 3D Gaussian Viewer & Mode Toggle ---------- */
+.gallery-head-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stage-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.mode-btn:hover {
+  color: var(--ink);
+}
+
+.mode-btn.active {
+  background: var(--ink);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
+}
+
+.stage-frame.mode-3d {
+  min-height: 520px;
+}
+
+.stage-3d-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: #0b0f19;
+  overflow: hidden;
+}
+
+.stage-3d-wrap[hidden] {
+  display: none;
+}
+
+.stage-3d-canvas {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.stage-3d-canvas:active {
+  cursor: grabbing;
+}
+
+.stage-3d-canvas canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+.stage-3d-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(11, 15, 25, 0.78);
+  backdrop-filter: blur(6px);
+  color: #f8fafc;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.stage-3d-loading[hidden] {
+  display: none;
+}
+
+.stage-3d-hint {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  z-index: 6;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(8px);
+  color: rgba(248, 250, 252, 0.9);
+  font-size: 0.78rem;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.stage-3d-reset {
+  position: absolute;
+  right: 132px;
+  bottom: 14px;
+  z-index: 7;
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.76);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.stage-3d-reset:hover {
+  background: rgba(15, 23, 42, 0.94);
+  transform: translateY(-1px);
+}
+
+.stage-frame.mode-3d .stage-arrow,
+.stage-frame.mode-3d .stage-expand {
+  z-index: 9;
+}
+
+@media (max-width: 680px) {
+  .gallery-showcase-head {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .stage-3d-hint {
+    display: none;
+  }
+}
