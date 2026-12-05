@@ -120,7 +120,7 @@ async function loadScene(sceneId) {
       up: [0, -1, 0],
     };
 
-    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=5`;
+    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=6`;
     setLoading(true, 'Downloading full 3D Gaussians… 0%');
 
     const fileBytes = await fetchWithProgress(url, abortCtrl.signal, (pct, loaded, total) => {
@@ -170,7 +170,13 @@ async function loadScene(sceneId) {
     controls.target.set(meta.lookAt[0], meta.lookAt[1], meta.lookAt[2]);
     controls.update();
 
-    const spark = new Spark.SparkRenderer({ renderer, minAlpha: 0.0001 });
+    // Match standard 3DGS (diff-gaussian-rasterization): +0.3 cov2d dilation without Mip-Splatting alpha attenuation
+    const spark = new Spark.SparkRenderer({
+      renderer,
+      preBlurAmount: 0.3,
+      blurAmount: 0.0,
+      minAlpha: 0.0001,
+    });
     scene.add(spark);
 
     const splatMesh = new Spark.SplatMesh({
