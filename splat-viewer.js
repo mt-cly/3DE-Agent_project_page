@@ -120,7 +120,7 @@ async function loadScene(sceneId) {
       up: [0, -1, 0],
     };
 
-    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=4`;
+    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=5`;
     setLoading(true, 'Downloading full 3D Gaussians… 0%');
 
     const fileBytes = await fetchWithProgress(url, abortCtrl.signal, (pct, loaded, total) => {
@@ -170,7 +170,7 @@ async function loadScene(sceneId) {
     controls.target.set(meta.lookAt[0], meta.lookAt[1], meta.lookAt[2]);
     controls.update();
 
-    const spark = new Spark.SparkRenderer({ renderer });
+    const spark = new Spark.SparkRenderer({ renderer, minAlpha: 0.0001 });
     scene.add(spark);
 
     const splatMesh = new Spark.SplatMesh({
