@@ -2,9 +2,6 @@
    3DE-Agent Project Page — Interactive WebGL2 3D Gaussian Splatting Viewer
    Uses Spark 2.x (@sparkjsdev/spark) + lossless zero-deletion .spz scenes
    streamed lazily from Hugging Face Hub on demand.
-   Uses a float16 (HalfFloatType) accumulation target so ultra-low-opacity
-   volumetric splats (spotlight beams, fog, glow) accumulate smoothly like
-   PyTorch diff-gaussian-rasterization without 8-bit framebuffer truncation.
    ========================================================================== */
 
 const HF_SPLAT_BASE = 'https://huggingface.co/datasets/mutou0308/3DE-Agent_splats/resolve/main/';
@@ -88,9 +85,6 @@ function disposeViewer() {
     try { state.resizeObserver?.disconnect(); } catch (_) {}
     try { state.renderer?.setAnimationLoop(null); } catch (_) {}
     try { state.splatMesh?.dispose?.(); } catch (_) {}
-    try { state.rt?.dispose?.(); } catch (_) {}
-    try { state.blitMat?.dispose?.(); } catch (_) {}
-    try { state.blitGeo?.dispose?.(); } catch (_) {}
     try { state.controls?.dispose?.(); } catch (_) {}
     try { state.renderer?.dispose?.(); } catch (_) {}
     state = null;
@@ -126,7 +120,7 @@ async function loadScene(sceneId) {
       up: [0, -1, 0],
     };
 
-    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=6`;
+    const url = `${HF_SPLAT_BASE}${encodeURIComponent(sceneId)}.spz?v=7`;
     setLoading(true, 'Downloading full 3D Gaussians… 0%');
 
     const fileBytes = await fetchWithProgress(url, abortCtrl.signal, (pct, loaded, total) => {
@@ -149,7 +143,6 @@ async function loadScene(sceneId) {
 
     const width = Math.max(1, container.clientWidth || wrap.clientWidth || 960);
     const height = Math.max(1, container.clientHeight || wrap.clientHeight || 540);
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const scene = new THREE.Scene();
     scene.background = new THREE.Color(0x0b0f19);
@@ -162,7 +155,7 @@ async function loadScene(sceneId) {
       antialias: false,
       powerPreference: 'high-performance',
     });
-    renderer.setPixelRatio(dpr);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(width, height, false);
     renderer.domElement.style.width = '100%';
     renderer.domElement.style.height = '100%';
@@ -177,7 +170,7 @@ async function loadScene(sceneId) {
     controls.target.set(meta.lookAt[0], meta.lookAt[1], meta.lookAt[2]);
     controls.update();
 
-    // Match standard 3DGS (diff-gaussian-rasterization): +0.3 cov2d dilation, no AA alpha attenuation
+    // Standard 3DGS cov2d dilation (+0.3) without Mip-Splatting alpha attenuation
     const spark = new Spark.SparkRenderer({
       renderer,
       preBlurAmount: 0.3,
@@ -185,57 +178,6 @@ async function loadScene(sceneId) {
       minAlpha: 0.0001,
     });
     scene.add(spark);
-
-    // Float16 accumulation buffer to avoid 8-bit framebuffer quantization-to-zero on volumetric beams
-    const gl = renderer.getContext();
-    const canHalfFloat = !!(
-      gl.getExtension('EXT_color_buffer_half_float') ||
-      gl.getExtension('EXT_color_buffer_float')
-    );
-
-    let rt = null;
-    let blitScene = null;
-    let blitCamera = null;
-    let blitGeo = null;
-    let blitMat = null;
-
-    if (canHalfFloat) {
-      rt = new THREE.WebGLRenderTarget(
-        Math.max(1, Math.round(width * dpr)),
-        Math.max(1, Math.round(height * dpr)),
-        {
-          type: THREE.HalfFloatType,
-          format: THREE.RGBAFormat,
-          colorSpace: THREE.SRGBColorSpace,
-          minFilter: THREE.LinearFilter,
-          magFilter: THREE.LinearFilter,
-          depthBuffer: true,
-        }
-      );
-      blitScene = new THREE.Scene();
-      blitCamera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
-      blitGeo = new THREE.PlaneGeometry(2, 2);
-      blitMat = new THREE.ShaderMaterial({
-        uniforms: { tDiffuse: { value: rt.texture } },
-        vertexShader: `
-          varying vec2 vUv;
-          void main() {
-            vUv = uv;
-            gl_Position = vec4(position.xy, 0.0, 1.0);
-          }
-        `,
-        fragmentShader: `
-          uniform sampler2D tDiffuse;
-          varying vec2 vUv;
-          void main() {
-            gl_FragColor = vec4(clamp(texture2D(tDiffuse, vUv).rgb, 0.0, 1.0), 1.0);
-          }
-        `,
-        depthTest: false,
-        depthWrite: false,
-      });
-      blitScene.add(new THREE.Mesh(blitGeo, blitMat));
-    }
 
     const splatMesh = new Spark.SplatMesh({
       fileBytes,
@@ -246,18 +188,13 @@ async function loadScene(sceneId) {
     const resizeObserver = new ResizeObserver(() => {
       const w = Math.max(1, container.clientWidth || 1);
       const h = Math.max(1, container.clientHeight || 1);
-      const curDpr = Math.min(window.devicePixelRatio || 1, 2);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
-      renderer.setPixelRatio(curDpr);
       renderer.setSize(w, h, false);
-      if (rt) {
-        rt.setSize(Math.max(1, Math.round(w * curDpr)), Math.max(1, Math.round(h * curDpr)));
-      }
     });
     resizeObserver.observe(container);
 
-    state = { scene, camera, renderer, controls, spark, splatMesh, rt, blitGeo, blitMat, resizeObserver };
+    state = { scene, camera, renderer, controls, spark, splatMesh, resizeObserver };
 
     await splatMesh.initialized;
     if (myToken !== loadToken) {
@@ -267,14 +204,7 @@ async function loadScene(sceneId) {
 
     renderer.setAnimationLoop(() => {
       controls.update();
-      if (rt && blitScene && blitCamera) {
-        renderer.setRenderTarget(rt);
-        renderer.render(scene, camera);
-        renderer.setRenderTarget(null);
-        renderer.render(blitScene, blitCamera);
-      } else {
-        renderer.render(scene, camera);
-      }
+      renderer.render(scene, camera);
     });
 
     setLoading(false);
